@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AndroidSessionsCompose</string>
+    <string name="home_welcome">Bem-vindo à Home!</string>
+    <string name="home_go_to_profile">Ir para o perfil</string>
+    <string name="home_go_to_details">Ir para detalhes</string>
+    <string name="profile_title">Perfil</string>
+    <string name="onboarding_screen_title">Welcome</string>
+    <string name="onboarding_screen_subtitle">Let\'s learn about Navigation?</string>
+    <string name="features_title">Learn about backstack</string>
+    <string name="features_subtitle">And nested navigation</string>
+    <string name="features_button">Continue</string>
+    <string name="final_step_title">Long Onboardings are so...</string>
+    <string name="final_step_button">I\'m ready to learn</string>
+    <string name="final_step_subtitle">boring</string>
+</resources>
