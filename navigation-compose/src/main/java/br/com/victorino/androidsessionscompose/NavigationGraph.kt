@@ -69,6 +69,7 @@ fun NavigationGraph(navController: NavHostController, modifier: Modifier = Modif
             composable("profile") { ProfileScreen() }
 
             composable("search") { SearchScreen() }
+
         }
     }
 }

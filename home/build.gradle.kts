@@ -2,6 +2,8 @@ plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.ksp)
+    alias(libs.plugins.hilt)
 
 }
 
@@ -57,6 +59,10 @@ dependencies {
 
     //data region
     implementation(libs.androidx.datastore)
+
+    //hilt region
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
 
 
     implementation(libs.androidx.ui.graphics)

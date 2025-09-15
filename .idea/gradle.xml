@@ -6,13 +6,17 @@
       <GradleProjectSettings>
         <option name="testRunner" value="CHOOSE_PER_TEST" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="gradleJvm" value="corretto-17" />
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/cats-data" />
+            <option value="$PROJECT_DIR$/data" />
             <option value="$PROJECT_DIR$/details" />
+            <option value="$PROJECT_DIR$/domain" />
             <option value="$PROJECT_DIR$/home" />
+            <option value="$PROJECT_DIR$/mvi" />
+            <option value="$PROJECT_DIR$/mvvm" />
             <option value="$PROJECT_DIR$/nav3" />
             <option value="$PROJECT_DIR$/navigation-compose" />
             <option value="$PROJECT_DIR$/onboarding" />
